@@ -78,7 +78,7 @@
     "@types/node": "latest",
     "oxfmt": "^0.81.0",
     "oxlint": "^1.95.0",
-    "tsrs": "7.1.0-beta.tsrs9",
+    "tsrs": "7.1.0-rc.1",
     "vitest": "^5.1.2"
   },
   "devEngines": {
